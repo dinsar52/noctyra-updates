@@ -1,26 +1,26 @@
 {
   "launcher": {
-    "version": "1.4.6-beta",
+    "version": "1.4.7-beta",
     "updateType": "release",
-    "baseVersion": "1.4.6-beta",
+    "baseVersion": "1.4.7-beta",
     "addonRevision": 0,
     "publishedAt": "2026-12-11",
-    "downloadUrl": "https://github.com/dinsar52/noctyra-updates/releases/download/v1.4.6-beta/Noctyra-Setup-1.4.6-beta.exe",
+    "downloadUrl": "https://github.com/dinsar52/noctyra-updates/releases/download/v1.4.7-beta/Noctyra-Setup-1.4.7-beta.exe",
     "changelog": {
-      "uk": "• Покращено частинки при ударі: збільшено кількість (до 96) та додано якісний радіальний спалах і багатошарові іскри\n• ViewModel розділено на окремі налаштування для основної руки та додаткової (лівої) руки (включно з обертанням Rot X/Y/Z)\n• Масштаб інтерфейсу ClickGUI тепер пропорційно масштабує всі кнопки, картки, перемикачі та спливаючі вікна\n• Додано зручний перемикач «Вогонь на екрані» (вкл/викл вогню + низький вогонь)\n• Оновлено тематичний фон головного меню лаунчера",
-      "en": "• Upgraded Hit Particles: higher count (up to 96) with crisp radial shockwave ring and multi-layered sparks\n• Split ViewModel into separate Main Hand and Offhand (Left Hand) settings including Rot X/Y/Z\n• ClickGUI UI scale now proportionally scales all buttons, cards, switches, popovers, and dock icons\n• Added intuitive Fire Overlay toggle (enable/disable fire + Low Fire option)\n• Updated launcher main menu with custom Obsidian Violet thematic artwork background",
-      "ru": "• Улучшены частицы при ударе: увеличено количество (до 96) и добавлена качественная радиальная вспышка и многослойные искры\n• ViewModel разделён на отдельные настройки для основной руки и дополнительной (левой) руки (включая вращение Rot X/Y/Z)\n• Масштаб интерфейса ClickGUI теперь пропорционально масштабирует все кнопки, карточки, переключатели и всплывающие окна\n• Добавлен удобный переключатель «Огонь на экране» (вкл/выкл огня + низкий огонь)\n• Обновлён тематический фон главного меню лаунчера"
+      "uk": "• Steam-подібний Google-профіль лаунчера: прив'язка Google-акаунта безпосередньо до лаунчера з власним кодом дружби (NCT-XXXX) та статусом\n• Система друзів та їхній онлайн: додавання друзів за кодом дружби, Google-поштою чи ніком, живий статус («У грі», «В мережі», «Відійшов», «Не в мережі») та пошук гравців Noctyra поруч у LAN/VPN\n• Усі попередні покращення: оновлені частинки удару, розділений ViewModel, пропорційне масштабування ClickGUI, перемикач вогню та новий фон лаунчера",
+      "en": "• Steam-style Launcher Google Profile: bind your Google account directly to the launcher with a unique Friend Code (NCT-XXXX) and live status\n• Friends & Live Online system: add friends by Friend Code, Google email, or nickname, track live status (In-Game, Online, Away, Offline), and discover nearby Noctyra players on LAN/VPN\n• Includes upgraded hit particles, split ViewModel, proportional ClickGUI scaling, Fire Overlay toggle, and new launcher background",
+      "ru": "• Steam-подобный Google-профиль лаунчера: привязка Google-аккаунта к самому лаунчеру с уникальным кодом дружбы (NCT-XXXX) и статусом\n• Система друзей и их онлайн: добавление друзей по коду дружбы, Google-почте или нику, живой статус («В игре», «В сети», «Отошёл», «Не в сети») и поиск игроков Noctyra рядом в LAN/VPN\n• Включает обновлённые частицы удара, разделённый ViewModel, пропорциональное масштабирование ClickGUI, переключатель огня и новый фон лаунчера"
     }
   },
   "visuals": {
     "26.3": {
-      "version": "1.4.6-beta",
-      "fileName": "noctyra-visuals-1.4.6-beta+26.3.jar",
-      "downloadUrl": "https://github.com/dinsar52/noctyra-updates/releases/download/v1.4.6-beta/noctyra-visuals-1.4.6-beta+26.3.jar",
+      "version": "1.4.7-beta",
+      "fileName": "noctyra-visuals-1.4.7-beta+26.3.jar",
+      "downloadUrl": "https://github.com/dinsar52/noctyra-updates/releases/download/v1.4.7-beta/noctyra-visuals-1.4.7-beta+26.3.jar",
       "changelog": {
-        "uk": "Більше якісних частинок при ударі, окремий ViewModel для основної та лівої руки, пропорційне масштабування кнопок ClickGUI та перемикач вогню.",
-        "en": "Richer hit particles, separate Main Hand & Offhand ViewModel settings, proportional ClickGUI button scaling, and Fire Overlay toggle.",
-        "ru": "Больше качественных частиц при ударе, отдельный ViewModel для основной и левой руки, пропорциональное масштабирование кнопок ClickGUI и переключатель огня."
+        "uk": "Оновлення версії до 1.4.7-beta (синхронізація з системою профілю та друзів лаунчера).",
+        "en": "Version bump to 1.4.7-beta (synced with launcher profile and friends system).",
+        "ru": "Обновление версии до 1.4.7-beta (синхронизация с системой профиля и друзей лаунчера)."
       }
     }
   }
