@@ -1,26 +1,26 @@
 {
   "launcher": {
-    "version": "1.4.4-beta",
+    "version": "1.4.5-beta",
     "updateType": "release",
-    "baseVersion": "1.4.4-beta",
+    "baseVersion": "1.4.5-beta",
     "addonRevision": 0,
     "publishedAt": "2026-12-10",
-    "downloadUrl": "https://github.com/dinsar52/noctyra-updates/releases/download/v1.4.4-beta/Noctyra-Setup-1.4.4-beta.exe",
+    "downloadUrl": "https://github.com/dinsar52/noctyra-updates/releases/download/v1.4.5-beta/Noctyra-Setup-1.4.5-beta.exe",
     "changelog": {
-      "uk": "• Оновлено ClickGUI Noctyra Visuals у стилі Pulse Visuals: плаваючий логотип зверху, вбудований пошук у шапці та бічні спливаючі вікна налаштувань (ліворуч/праворуч) без закриття сітки модулів\n• Додано функцію NoFog (повне прибирання туману для чіткої видимості)\n• Додано модуль «Атмосфера (Час і Погода)» із налаштуванням клієнтської погоди (Ясно / Дощ / Гроза) та часу доби\n• Додано віджет «Кулдауни предметів» (Cooldowns HUD) з іконками, прогрес-баром та підтримкою HUD-редактора\n• Додано перемикач «Вимкнути скорборд (бічний HUD)» (приховує серверну бічну панель статистики на FunTime тощо) та швидкий доступ до «Редактора HUD» для переміщення всіх віджетів у будь-яку частину екрана",
-      "en": "• Redesigned Noctyra Visuals ClickGUI in Pulse Visuals style: floating top brand header, inline search pill, and left/right floating side popovers for module settings while keeping the grid visible\n• Added NoFog toggle (removes distance & environmental fog completely)\n• Added Atmosphere (Time & Weather) module with client-side weather override (Clear / Rain / Thunder) and time-of-day slider\n• Added Cooldowns HUD widget with item icons, progress bars, and HUD Editor positioning/scaling\n• Added 'Disable Scoreboard (Sidebar)' toggle to hide server sidebar stats and a direct 'HUD Editor' card in the HUD tab to freely drag widgets anywhere on screen",
-      "ru": "• Обновлён ClickGUI Noctyra Visuals в стиле Pulse Visuals: плавающий логотип сверху, встроенный поиск в шапке и боковые всплывающие окна настроек (слева/справа) без скрытия сетки модулей\n• Добавлена функция NoFog (полное отключение тумана для чёткой видимости)\n• Добавлен модуль «Атмосфера (Время и Погода)» с настройкой клиентской погоды (Ясно / Дождь / Гроза) и времени суток\n• Добавлен виджет «Кулдауны предметов» (Cooldowns HUD) с иконками, прогресс-баром и поддержкой HUD-редактора\n• Добавлен переключатель «Отключить скорборд (боковой HUD)» для скрытия серверной боковой панели и карточка «Редактор HUD» для свободного перемещения виджетов по экрану"
+      "uk": "• Додано перемикач «Вимкнути скорборд (бічний HUD)» — приховує серверну бічну панель статистики (FunTime тощо)\n• Додано швидку кнопку «Редактор HUD (Переміщення)» у вкладці HUD і покращено редактор позицій (вільне переміщення всіх віджетів по всьому екрану)\n• Захист моду Noctyra Visuals: мод завантажується напряму без копіювання .jar у папку mods (його неможливо витягти з mods/)",
+      "en": "• Added 'Disable Scoreboard (Sidebar)' toggle to hide server sidebar stats\n• Added a direct 'HUD Editor (Move Widgets)' card in the HUD tab and improved free screen-wide dragging for all widgets\n• Protected Noctyra Visuals loading: the mod is loaded directly without placing its .jar inside the mods folder",
+      "ru": "• Добавлен переключатель «Отключить скорборд (боковой HUD)» — скрывает серверную боковую панель статистики\n• Добавлена кнопка «Редактор HUD (Перемещение)» во вкладке HUD и улучшено свободное перетаскивание виджетов по всему экрану\n• Защита мода Noctyra Visuals: мод загружается напрямую без копирования .jar в папку mods (его нельзя вытащить из mods/)"
     }
   },
   "visuals": {
     "26.3": {
-      "version": "1.4.4-beta",
-      "fileName": "noctyra-visuals-1.4.4-beta+26.3.jar",
-      "downloadUrl": "https://github.com/dinsar52/noctyra-updates/releases/download/v1.4.4-beta/noctyra-visuals-1.4.4-beta+26.3.jar",
+      "version": "1.4.5-beta",
+      "fileName": "noctyra-visuals-1.4.5-beta+26.3.jar",
+      "downloadUrl": "https://github.com/dinsar52/noctyra-updates/releases/download/v1.4.5-beta/noctyra-visuals-1.4.5-beta+26.3.jar",
       "changelog": {
-        "uk": "Новий ClickGUI у стилі Pulse Visuals (бічні поповери), NoFog, Атмосфера (Час і Погода) та Кулдауни предметів HUD.",
-        "en": "New Pulse Visuals-style ClickGUI (floating side popovers), NoFog, Atmosphere (Time & Weather), and Cooldowns HUD.",
-        "ru": "Новый ClickGUI в стиле Pulse Visuals (боковые поповеры), NoFog, Атмосфера (Время и Погода) и Кулдауны предметов HUD."
+        "uk": "Додано «Вимкнути скорборд (бічний HUD)» та покращено переміщення віджетів у HUD-редакторі.",
+        "en": "Added 'Disable Scoreboard (Sidebar)' toggle and improved free widget dragging in HUD Editor.",
+        "ru": "Добавлен переключатель «Отключить скорборд (боковой HUD)» и улучшено перемещение виджетов в HUD-редакторе."
       }
     }
   }
