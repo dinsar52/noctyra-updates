@@ -1,0 +1,5 @@
+*.exe
+*.jar
+*.tmp
+*.log
+publish-github-update.ps1

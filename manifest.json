@@ -1,0 +1,27 @@
+{
+  "launcher": {
+    "version": "1.4.1",
+    "updateType": "addon",
+    "baseVersion": "1.4.0",
+    "addonRevision": 1,
+    "publishedAt": "2026-12-10",
+    "downloadUrl": "https://github.com/dinsar52/noctyra-updates/releases/download/v1.4.1/Noctyra-Setup-1.4.1.exe",
+    "changelog": {
+      "uk": "• Доповнення 1.4.1 до версії 1.4.0\n• Усі моди (Noctyra Visuals + Fabric API + FPS-пак) переписано під Minecraft 26.3 без змін у функціоналі\n• Видалено версію Minecraft 26.1 (автоматична міграція конфігу на 26.3)\n• Увімкнено онлайн-автооновлення через GitHub для всіх пристроїв",
+      "en": "• Addon 1.4.1 for version 1.4.0\n• All mods (Noctyra Visuals + Fabric API + FPS pack) ported to Minecraft 26.3 with no feature changes\n• Removed Minecraft 26.1 (automatic config migration to 26.3)\n• Enabled online GitHub auto-updates for all devices",
+      "ru": "• Дополнение 1.4.1 к версии 1.4.0\n• Все моды (Noctyra Visuals + Fabric API + FPS-пак) переписаны под Minecraft 26.3 без изменений функционала\n• Удалена версия Minecraft 26.1 (автоматическая миграция конфига на 26.3)\n• Включены онлайн-автообновления через GitHub для всех устройств"
+    }
+  },
+  "visuals": {
+    "26.3": {
+      "version": "1.4.1",
+      "fileName": "noctyra-visuals-1.4.1+26.3.jar",
+      "downloadUrl": "https://github.com/dinsar52/noctyra-updates/releases/download/v1.4.1/noctyra-visuals-1.4.1+26.3.jar",
+      "changelog": {
+        "uk": "Портування Noctyra Visuals на Minecraft 26.3 (без змін у функціоналі).",
+        "en": "Ported Noctyra Visuals to Minecraft 26.3 (no feature changes).",
+        "ru": "Портирование Noctyra Visuals на Minecraft 26.3 (без изменений функционала)."
+      }
+    }
+  }
+}
