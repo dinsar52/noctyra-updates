@@ -1,26 +1,26 @@
 {
   "launcher": {
-    "version": "1.4.2",
+    "version": "1.4.3",
     "updateType": "release",
-    "baseVersion": "1.4.2",
+    "baseVersion": "1.4.3",
     "addonRevision": 0,
     "publishedAt": "2026-12-10",
-    "downloadUrl": "https://github.com/dinsar52/noctyra-updates/releases/download/v1.4.2/Noctyra-Setup-1.4.2.exe",
+    "downloadUrl": "https://github.com/dinsar52/noctyra-updates/releases/download/v1.4.3/Noctyra-Setup-1.4.3.exe",
     "changelog": {
-      "uk": "• Повністю перероблено меню налаштувань візуалів (ClickGUI) у сучасному темному стилі: 2-колонкові картки модулів, плавні перемикачі, кнопка «•••» для детальних налаштувань, пошук, аватар і нижня док-панель\n• Адаптивний розмір меню налаштувань — автоматично збільшується і зменшується відповідно до розміру інтерфейсу (GUI Scale) в Minecraft + тонке налаштування масштабу\n• Додано інтерактивний перетягуваний повзунок прокрутки (Scrollbar) та плавний скрол коліщатком у всіх розділах\n• Повна настройка GUI/HUD: індивідуальний та загальний розмір кожного елемента (ресайз коліщатком або за куточок у HUD Editor), попередження й блимання кінця бафів/зілля, 4 формати міцності броні + горизонтальний/вертикальний режим і смужка міцності",
-      "en": "• Completely redesigned ClickGUI in sleek modern dark-violet style: 2-column module cards, smooth pill toggles, '...' sub-settings drawer, live search, avatar & floating bottom dock\n• Responsive ClickGUI sizing that automatically scales up/down with Minecraft's GUI Scale + fine scale multiplier\n• Added interactive draggable scrollbar thumb & track click plus silky smooth mouse-wheel scrolling\n• Full HUD customization: global & per-widget sizing (scroll or drag corner handle in HUD Editor), expiring potion/buff warnings & blinking, 4 armor durability formats + horizontal/vertical mode & durability bar",
-      "ru": "• Полностью переработано меню настроек визуалов (ClickGUI) в современном тёмном стиле: 2-колоночные карточки модулей, плавные переключатели, кнопка «•••» для детальных настроек, поиск, аватар и нижняя док-панель\n• Адаптивный размер меню — автоматически увеличивается и уменьшается в зависимости от масштаба интерфейса (GUI Scale) в Minecraft\n• Добавлен интерактивный перетаскиваемый ползунок прокрутки (Scrollbar) и плавный скролл колёсиком\n• Полная настройка GUI/HUD: размер каждого элемента (колёсиком или за уголок в HUD Editor), предупреждение и мигание конца баффов/зелий, 4 формата прочности брони + горизонтальный/вертикальный режим и полоска прочности"
+      "uk": "• Повністю видалено вкладку та білд Rust + Iced (інсталятор став легшим)\n• Розділено вкладки: «Visuals» (окремо для Noctyra Visuals 26.3) та «Версії MC» (окремо для Vanilla, Fabric і Forge)\n• Додано всі 67 чистих версій Minecraft Vanilla від 26.4 до 1.8.9, а також популярні версії Fabric (26.4–1.16.5) та Forge (1.20.1–1.12.2) із пошуком і фільтрами\n• Усі версії скачуються лише на вимогу кнопкою «СКАЧАТЬ» після вибору версії (а не при встановленні сетапу)\n• У налаштуваннях Noctyra Visuals додано окремий перемикач «Вимкнути вогонь на екрані» (повністю прибирає вогонь від першої особи)",
+      "en": "• Completely removed Rust + Iced tab & binary (lighter installer)\n• Split into separate tabs: 'Visuals' (Noctyra Visuals 26.3) and 'MC Versions' (Vanilla, Fabric & Forge)\n• Added all 67 Vanilla Minecraft releases from 26.4 down to 1.8.9 plus popular Fabric (26.4–1.16.5) and Forge (1.20.1–1.12.2) builds with filters & live search\n• All versions download on demand via a dedicated Download button when selected (nothing pre-downloaded during setup)\n• Added 'Disable Fire Overlay' toggle in Noctyra Visuals settings",
+      "ru": "• Полностью удалены вкладка и билд Rust + Iced (установщик стал легче)\n• Разделены вкладки: «Visuals» (отдельно для Noctyra Visuals 26.3) и «Версии MC» (отдельно для Vanilla, Fabric и Forge)\n• Добавлены все 67 чистых версий Minecraft Vanilla от 26.4 до 1.8.9, а также популярные версии Fabric (26.4–1.16.5) и Forge (1.20.1–1.12.2) с поиском и фильтрами\n• Все версии скачиваются только по кнопке «СКАЧАТЬ» после выбора версии (а не при установке сетапа)\n• В настройках Noctyra Visuals добавлен переключатель «Отключить огонь на экране»"
     }
   },
   "visuals": {
     "26.3": {
-      "version": "1.4.2",
-      "fileName": "noctyra-visuals-1.4.2+26.3.jar",
-      "downloadUrl": "https://github.com/dinsar52/noctyra-updates/releases/download/v1.4.2/noctyra-visuals-1.4.2+26.3.jar",
+      "version": "1.4.3",
+      "fileName": "noctyra-visuals-1.4.3+26.3.jar",
+      "downloadUrl": "https://github.com/dinsar52/noctyra-updates/releases/download/v1.4.3/noctyra-visuals-1.4.3+26.3.jar",
       "changelog": {
-        "uk": "Новий сучасний ClickGUI з 2-колонковими картками, перетягуваним повзунком прокрутки й авто-масштабом під GUI Scale Minecraft; повна настройка розмірів усіх HUD-віджетів, таймерів бафів та міцності броні.",
-        "en": "New modern 2-column ClickGUI with draggable scrollbar & Minecraft GUI Scale responsiveness; full HUD sizing, expiring buff warnings & armor durability customization.",
-        "ru": "Новый современный ClickGUI с 2-колоночными карточками, перетаскиваемым ползунком прокрутки и авто-масштабом под GUI Scale Minecraft; полная настройка размеров HUD, таймеров баффов и прочности брони."
+        "uk": "Додано налаштування «Вимкнути вогонь на екрані» у вкладці Visuals.",
+        "en": "Added 'Disable Fire Overlay' toggle in the Visuals tab.",
+        "ru": "Добавлена настройка «Отключить огонь на экране» во вкладке Visuals."
       }
     }
   }
