@@ -1,26 +1,26 @@
 {
   "launcher": {
-    "version": "1.4.1",
-    "updateType": "addon",
-    "baseVersion": "1.4.0",
-    "addonRevision": 1,
+    "version": "1.4.2",
+    "updateType": "release",
+    "baseVersion": "1.4.2",
+    "addonRevision": 0,
     "publishedAt": "2026-12-10",
-    "downloadUrl": "https://github.com/dinsar52/noctyra-updates/releases/download/v1.4.1/Noctyra-Setup-1.4.1.exe",
+    "downloadUrl": "https://github.com/dinsar52/noctyra-updates/releases/download/v1.4.2/Noctyra-Setup-1.4.2.exe",
     "changelog": {
-      "uk": "• Доповнення 1.4.1 до версії 1.4.0\n• Усі моди (Noctyra Visuals + Fabric API + FPS-пак) переписано під Minecraft 26.3 без змін у функціоналі\n• Видалено версію Minecraft 26.1 (автоматична міграція конфігу на 26.3)\n• Увімкнено онлайн-автооновлення через GitHub для всіх пристроїв",
-      "en": "• Addon 1.4.1 for version 1.4.0\n• All mods (Noctyra Visuals + Fabric API + FPS pack) ported to Minecraft 26.3 with no feature changes\n• Removed Minecraft 26.1 (automatic config migration to 26.3)\n• Enabled online GitHub auto-updates for all devices",
-      "ru": "• Дополнение 1.4.1 к версии 1.4.0\n• Все моды (Noctyra Visuals + Fabric API + FPS-пак) переписаны под Minecraft 26.3 без изменений функционала\n• Удалена версия Minecraft 26.1 (автоматическая миграция конфига на 26.3)\n• Включены онлайн-автообновления через GitHub для всех устройств"
+      "uk": "• Повністю перероблено меню налаштувань візуалів (ClickGUI) у сучасному темному стилі: 2-колонкові картки модулів, плавні перемикачі, кнопка «•••» для детальних налаштувань, пошук, аватар і нижня док-панель\n• Адаптивний розмір меню налаштувань — автоматично збільшується і зменшується відповідно до розміру інтерфейсу (GUI Scale) в Minecraft + тонке налаштування масштабу\n• Додано інтерактивний перетягуваний повзунок прокрутки (Scrollbar) та плавний скрол коліщатком у всіх розділах\n• Повна настройка GUI/HUD: індивідуальний та загальний розмір кожного елемента (ресайз коліщатком або за куточок у HUD Editor), попередження й блимання кінця бафів/зілля, 4 формати міцності броні + горизонтальний/вертикальний режим і смужка міцності",
+      "en": "• Completely redesigned ClickGUI in sleek modern dark-violet style: 2-column module cards, smooth pill toggles, '...' sub-settings drawer, live search, avatar & floating bottom dock\n• Responsive ClickGUI sizing that automatically scales up/down with Minecraft's GUI Scale + fine scale multiplier\n• Added interactive draggable scrollbar thumb & track click plus silky smooth mouse-wheel scrolling\n• Full HUD customization: global & per-widget sizing (scroll or drag corner handle in HUD Editor), expiring potion/buff warnings & blinking, 4 armor durability formats + horizontal/vertical mode & durability bar",
+      "ru": "• Полностью переработано меню настроек визуалов (ClickGUI) в современном тёмном стиле: 2-колоночные карточки модулей, плавные переключатели, кнопка «•••» для детальных настроек, поиск, аватар и нижняя док-панель\n• Адаптивный размер меню — автоматически увеличивается и уменьшается в зависимости от масштаба интерфейса (GUI Scale) в Minecraft\n• Добавлен интерактивный перетаскиваемый ползунок прокрутки (Scrollbar) и плавный скролл колёсиком\n• Полная настройка GUI/HUD: размер каждого элемента (колёсиком или за уголок в HUD Editor), предупреждение и мигание конца баффов/зелий, 4 формата прочности брони + горизонтальный/вертикальный режим и полоска прочности"
     }
   },
   "visuals": {
     "26.3": {
-      "version": "1.4.1",
-      "fileName": "noctyra-visuals-1.4.1+26.3.jar",
-      "downloadUrl": "https://github.com/dinsar52/noctyra-updates/releases/download/v1.4.1/noctyra-visuals-1.4.1+26.3.jar",
+      "version": "1.4.2",
+      "fileName": "noctyra-visuals-1.4.2+26.3.jar",
+      "downloadUrl": "https://github.com/dinsar52/noctyra-updates/releases/download/v1.4.2/noctyra-visuals-1.4.2+26.3.jar",
       "changelog": {
-        "uk": "Портування Noctyra Visuals на Minecraft 26.3 (без змін у функціоналі).",
-        "en": "Ported Noctyra Visuals to Minecraft 26.3 (no feature changes).",
-        "ru": "Портирование Noctyra Visuals на Minecraft 26.3 (без изменений функционала)."
+        "uk": "Новий сучасний ClickGUI з 2-колонковими картками, перетягуваним повзунком прокрутки й авто-масштабом під GUI Scale Minecraft; повна настройка розмірів усіх HUD-віджетів, таймерів бафів та міцності броні.",
+        "en": "New modern 2-column ClickGUI with draggable scrollbar & Minecraft GUI Scale responsiveness; full HUD sizing, expiring buff warnings & armor durability customization.",
+        "ru": "Новый современный ClickGUI с 2-колоночными карточками, перетаскиваемым ползунком прокрутки и авто-масштабом под GUI Scale Minecraft; полная настройка размеров HUD, таймеров баффов и прочности брони."
       }
     }
   }
