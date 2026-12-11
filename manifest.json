@@ -1,15 +1,15 @@
 {
   "launcher": {
-    "version": "1.4.8.3-beta",
+    "version": "1.4.8.4-beta",
     "updateType": "addon",
     "baseVersion": "1.4.8-beta",
-    "addonRevision": 3,
+    "addonRevision": 4,
     "publishedAt": "2026-12-11",
-    "downloadUrl": "https://github.com/dinsar52/noctyra-updates/releases/download/v1.4.8.3-beta/Noctyra-Setup-1.4.8.3-beta.exe",
+    "downloadUrl": "https://github.com/dinsar52/noctyra-updates/releases/download/v1.4.8.4-beta/Noctyra-Setup-1.4.8.4-beta.exe",
     "changelog": {
-      "uk": "• Перевірка існування пошти в Google (правила Gmail + жива перевірка DNS MX серверів Google із чіткою помилкою)\n• 3 нові металеві рамки профілю в стилі PUBG Mobile: Бронза, Срібло та Золото\n• Ексклюзивний банер «✦ NOCTYRA OG FOUNDER» лише для акаунтів, зареєстрованих до цього оновлення (для нових гравців заблоковано)\n• 3 типи акаунтів: Базовий (безкоштовний), ★ PRO (куплений) та ⚡ ГЛ. Адміністратор (розробника) з адмін-панеллю видачі підписок за @username",
-      "en": "• Google email verification (strict Gmail format rules + live Google DNS MX verification)\n• 3 new PUBG Mobile-style metallic profile frames: Bronze, Silver, and Gold\n• Exclusive «✦ NOCTYRA OG FOUNDER» banner granted only to accounts registered before this update (locked for new registrations)\n• 3 account tiers: Basic, ★ PRO, and ⚡ Head Administrator with a secure tier-granting admin panel",
-      "ru": "• Проверка существования почты в Google (правила Gmail + живая проверка DNS MX серверов Google)\n• 3 новые металлические рамки профиля в стиле PUBG Mobile: Бронза, Серебро и Золото\n• Эксклюзивный баннер «✦ NOCTYRA OG FOUNDER» только для аккаунтов, зарегистрированных до этого обновления (заблокирован для новых)\n• 3 типа аккаунтов: Базовый, ★ PRO и ⚡ ГЛ. Администратор с админ-панелью выдачи подписок по @username"
+      "uk": "• Нова вкладка «Магазин»: вітрина підписок (Базовий / ★ PRO / ⚡ ГЛ. Адміністратор), колекційних рамок профілю та банерів із живим переглядом на власному аватарі\n• Оновлений ексклюзивний банер Noctyra OG Founder: збережено фірмову кольорову гаму, додано логотип Noctyra (як на ярлику) та світловий підпис NOCTYRA\n• Оновлені рангові рамки Бронза, Срібло та Золото в стилі PUBG Mobile: фігурні металеві кути-крила, бічні шеврони, верхній герб/корона з каменем і нижній щит рангу (I / II / III)",
+      "en": "• New Store tab: showcase for account tiers (Basic / ★ PRO / ⚡ Head Admin), collectible frames & banners with live avatar preview\n• Upgraded exclusive Noctyra OG Founder banner: preserved signature nebula colors + added Noctyra shortcut logo and glowing NOCTYRA wordmark\n• Upgraded PUBG Mobile-style Bronze, Silver & Gold frames: sculpted metallic corner armor wings, side chevrons, top crown/crest with gem & rank shield (I / II / III)",
+      "ru": "• Новая вкладка «Магазин»: витрина подписок (Базовый / ★ PRO / ⚡ ГЛ. Администратор), коллекционных рамок и баннеров с живым предпросмотром\n• Обновлённый эксклюзивный баннер Noctyra OG Founder: сохранён фирменный цвет, добавлен логотип Noctyra (как на ярлыке) и подпись NOCTYRA\n• Обновлённые ранговые рамки Бронза, Серебро и Золото в стиле PUBG Mobile: фигурные металлические крылья-углы, шевроны, верхняя корона/герб и щит ранга (I / II / III)"
     }
   },
   "visuals": {
