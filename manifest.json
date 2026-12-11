@@ -1,26 +1,26 @@
 {
   "launcher": {
-    "version": "1.4.8.6-beta",
+    "version": "1.4.8.7-beta",
     "updateType": "addon",
     "baseVersion": "1.4.8-beta",
-    "addonRevision": 6,
+    "addonRevision": 7,
     "publishedAt": "2026-12-11",
-    "downloadUrl": "https://github.com/dinsar52/noctyra-updates/releases/download/v1.4.8.6-beta/Noctyra-Setup-1.4.8.6-beta.exe",
+    "downloadUrl": "https://github.com/dinsar52/noctyra-updates/releases/download/v1.4.8.7-beta/Noctyra-Setup-1.4.8.7-beta.exe",
     "changelog": {
-      "uk": "• Вкладка «Встановлені»: додано кнопку видалення скачаних версій Minecraft з підтвердженням у 2 кліки (налаштування, бінди та список серверів автоматично зберігаються у спільному профілі)\n• Noctyra Visuals 26.3 — система міток («Мітки»): ставте точки на карті (швидка мітка на N, менеджер міток і друзів на M) та діліться ними в реальному часі з доданими друзями\n• Покращено та перевірено мультиплеєр для звичайних версій Minecraft (1.16.4–1.21.11 та 26.x): передаються всі 4 параметри API-хостів для стабільної роботи локального services-адаптера на всіх версіях authlib",
-      "en": "• Installed tab: added 2-click delete button for downloaded Minecraft versions (shared settings, keybinds, and server list are preserved automatically)\n• Noctyra Visuals 26.3 — Waypoints («Мітки»): place world markers (quick marker on N, Waypoints & Friends manager on M) and share them live with trusted friends\n• Improved & verified Multiplayer on standard Minecraft versions (1.16.4–1.21.11 & 26.x): passes all 4 API host JVM properties so the local services stub activates cleanly across every authlib version",
-      "ru": "• Вкладка «Установленные»: добавлена кнопка удаления скачанных версий Minecraft с подтверждением в 2 клика (настройки, бинды и список серверов сохраняются автоматически)\n• Noctyra Visuals 26.3 — система меток («Метки»): ставьте точки в мире (быстрая метка на N, менеджер меток и друзей на M) и делитесь ими в реальном времени с добавленными друзьями\n• Улучшен и проверен мультиплеер на обычных версиях Minecraft (1.16.4–1.21.11 и 26.x): передаются все 4 параметра API-хостов для стабильной работы локального services-адаптера на всех версиях authlib"
+      "uk": "• Виправлено запуск Minecraft 1.8.9 – 1.12.2: вікно гри відкривається коректно (javaw.exe), підтримується роздільна здатність та безпечна двостороння синхронізація біндів і мови\n• Значок Noctyra біля ніка (як у Lunar Client): іконка клієнта тепер відображається одразу після ніка гравця над головою, у списку TAB та в Target HUD з живою синхронізацією онлайн-гравців через лаунчер\n• Оновлено «Мітки» (M / N): виправлено введення назв, додано перейменування міток, повну синхронізацію із зареєстрованими друзями Noctyra Launcher та швидкий обмін мітками в 1 клік",
+      "en": "• Fixed launching Minecraft 1.8.9 – 1.12.2: game window opens visibly via javaw.exe with proper resolution and clean LWJGL 2/3 keybind & language sync\n• Lunar-style Noctyra Icon Badge: displays the crisp Noctyra icon right after player nicknames in-world, in TAB list, and in Target HUD with live online presence sync\n• Upgraded Waypoints (M / N): fixed text typing & waypoint naming/renaming via native inputs, automatic sync with registered Noctyra Launcher friends, and instant 1-click waypoint sharing",
+      "ru": "• Исправлен запуск Minecraft 1.8.9 – 1.12.2: окно игры открывается корректно (javaw.exe), работает разрешение и безопасная двусторонняя синхронизация биндов и языка\n• Значок Noctyra возле ника (как в Lunar Client): иконка клиента теперь отображается сразу после ника игрока над головой, в TAB и в Target HUD с живой синхронизацией онлайн-игроков через лаунчер\n• Обновлены «Метки» (M / N): исправлен ввод названий, добавлено переименование меток, автоматическая синхронизация с зарегистрированными друзьями Noctyra Launcher и мгновенный обмен метками в 1 клик"
     }
   },
   "visuals": {
     "26.3": {
-      "version": "1.4.8.6-beta",
-      "fileName": "noctyra-visuals-1.4.8.6-beta+26.3.jar",
-      "downloadUrl": "https://github.com/dinsar52/noctyra-updates/releases/download/v1.4.8.6-beta/noctyra-visuals-1.4.8.6-beta+26.3.jar",
+      "version": "1.4.8.7-beta",
+      "fileName": "noctyra-visuals-1.4.8.7-beta+26.3.jar",
+      "downloadUrl": "https://github.com/dinsar52/noctyra-updates/releases/download/v1.4.8.7-beta/noctyra-visuals-1.4.8.7-beta+26.3.jar",
       "changelog": {
-        "uk": "Нова система міток («Мітки»): створення кольорових точок на карті (клавіша M — меню, N — швидка мітка), відображення дистанції в 3D та синхронізація міток із друзями в реальному часі.",
-        "en": "New Waypoints system: create colored 3D world markers (M — manager, N — quick marker), live distance overlay, and real-time waypoint sharing with friends.",
-        "ru": "Новая система меток («Метки»): создание цветных 3D-точек в мире (M — меню, N — быстрая метка), отображение дистанции и синхронизация меток с друзьями в реальном времени."
+        "uk": "Значок Noctyra біля ніка (над головою, у TAB та Target HUD як у Lunar), синхронізація зареєстрованих друзів із лаунчером, виправлене введення назв міток та обмін мітками в 1 клік.",
+        "en": "Lunar-style Noctyra icon badge next to nicknames (nametag, TAB, Target HUD), automatic registered friends sync with launcher, fixed waypoint naming/renaming and 1-click sharing.",
+        "ru": "Значок Noctyra возле ника (над головой, в TAB и Target HUD как в Lunar), синхронизация зарегистрированных друзей с лаунчером, исправленный ввод названий меток и обмен метками в 1 клик."
       }
     }
   }
