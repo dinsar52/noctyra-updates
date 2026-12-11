@@ -1,26 +1,26 @@
 {
   "launcher": {
-    "version": "1.4.8.5-beta",
+    "version": "1.4.8.6-beta",
     "updateType": "addon",
     "baseVersion": "1.4.8-beta",
-    "addonRevision": 5,
+    "addonRevision": 6,
     "publishedAt": "2026-12-11",
-    "downloadUrl": "https://github.com/dinsar52/noctyra-updates/releases/download/v1.4.8.5-beta/Noctyra-Setup-1.4.8.5-beta.exe",
+    "downloadUrl": "https://github.com/dinsar52/noctyra-updates/releases/download/v1.4.8.6-beta/Noctyra-Setup-1.4.8.6-beta.exe",
     "changelog": {
-      "uk": "• Повністю виправлено мультиплеєр і чат на всіх версіях Minecraft (1.16.4–1.21.11 та 26.x) для офлайн-акаунтів через локальний loopback services-адаптер\n• Автоматична синхронізація версій (як у Legacy Launcher): при переході між 26.3, 1.21.11, 1.16.5 тощо автоматично переносяться налаштування керування, чутливість, гучність, FOV, мова, список серверів (servers.dat), ресурспаки та шейдери\n• Версія з Noctyra Visuals та рангові рамки «Срібло» й «Золото» тепер доступні ексклюзивно з підпискою ★ PRO (стандартні версії 26.4–1.8.9 та рамка «Бронза» — безкоштовні)\n• Консоль приховано для звичайних гравців і перетворено на інтерактивну Head Admin Console (команди help, grant, whois, status, refresh, check-updates, stop, open-dir); з Магазину прибрано картку ГЛ. Адміністратора",
-      "en": "• Fixed Multiplayer & Chat across all Minecraft versions (1.16.4–1.21.11 & 26.x) for offline accounts via local loopback services stub\n• Legacy-Launcher-style cross-version sync: switching between 26.3, 1.21.11, 1.16.5, etc. automatically carries over options, keybinds, sensitivity, volume, FOV, server list (servers.dat), resourcepacks & shaderpacks\n• Noctyra Visuals versions and Silver/Gold rank frames now require ★ PRO (standard versions 26.4–1.8.9 & Bronze frame remain free)\n• Interactive Head Admin Console restricted to Head Admin only; removed Head Admin card from Store",
-      "ru": "• Полностью исправлен мультиплеер и чат на всех версиях Minecraft (1.16.4–1.21.11 и 26.x) для офлайн-аккаунтов\n• Автосинхронизация версий (как в Legacy Launcher): при переходе между 26.3, 1.21.11, 1.16.5 автоматически переносятся настройки, бинды, чувствительность, громкость, список серверов (servers.dat), ресурспаки и шейдеры\n• Версия с Noctyra Visuals и рамки «Серебро» и «Золото» теперь эксклюзивно для подписки ★ PRO (обычные версии 26.4–1.8.9 и «Бронза» бесплатны)\n• Консоль скрыта для обычных игроков и стала интерактивной Head Admin Console; карточка ГЛ. Администратора убрана из Магазина"
+      "uk": "• Вкладка «Встановлені»: додано кнопку видалення скачаних версій Minecraft з підтвердженням у 2 кліки (налаштування, бінди та список серверів автоматично зберігаються у спільному профілі)\n• Noctyra Visuals 26.3 — система міток («Мітки»): ставте точки на карті (швидка мітка на N, менеджер міток і друзів на M) та діліться ними в реальному часі з доданими друзями\n• Покращено та перевірено мультиплеєр для звичайних версій Minecraft (1.16.4–1.21.11 та 26.x): передаються всі 4 параметри API-хостів для стабільної роботи локального services-адаптера на всіх версіях authlib",
+      "en": "• Installed tab: added 2-click delete button for downloaded Minecraft versions (shared settings, keybinds, and server list are preserved automatically)\n• Noctyra Visuals 26.3 — Waypoints («Мітки»): place world markers (quick marker on N, Waypoints & Friends manager on M) and share them live with trusted friends\n• Improved & verified Multiplayer on standard Minecraft versions (1.16.4–1.21.11 & 26.x): passes all 4 API host JVM properties so the local services stub activates cleanly across every authlib version",
+      "ru": "• Вкладка «Установленные»: добавлена кнопка удаления скачанных версий Minecraft с подтверждением в 2 клика (настройки, бинды и список серверов сохраняются автоматически)\n• Noctyra Visuals 26.3 — система меток («Метки»): ставьте точки в мире (быстрая метка на N, менеджер меток и друзей на M) и делитесь ими в реальном времени с добавленными друзьями\n• Улучшен и проверен мультиплеер на обычных версиях Minecraft (1.16.4–1.21.11 и 26.x): передаются все 4 параметра API-хостов для стабильной работы локального services-адаптера на всех версиях authlib"
     }
   },
   "visuals": {
     "26.3": {
-      "version": "1.4.8.1-beta",
-      "fileName": "noctyra-visuals-1.4.8.1-beta+26.3.jar",
-      "downloadUrl": "https://github.com/dinsar52/noctyra-updates/releases/download/v1.4.8.1-beta/noctyra-visuals-1.4.8.1-beta+26.3.jar",
+      "version": "1.4.8.6-beta",
+      "fileName": "noctyra-visuals-1.4.8.6-beta+26.3.jar",
+      "downloadUrl": "https://github.com/dinsar52/noctyra-updates/releases/download/v1.4.8.6-beta/noctyra-visuals-1.4.8.6-beta+26.3.jar",
       "changelog": {
-        "uk": "Безпечне відстеження ігрової активності («На сервері» / «В одиночній грі» без передачі IP) + оновлений сучасний інтерфейс налаштувань.",
-        "en": "Privacy-safe activity tracking (On a server / Singleplayer without IP exposure) + modern settings UI.",
-        "ru": "Безопасное отслеживание игровой активности («На сервере» / «В одиночной игре» без передачи IP) + современный интерфейс настроек."
+        "uk": "Нова система міток («Мітки»): створення кольорових точок на карті (клавіша M — меню, N — швидка мітка), відображення дистанції в 3D та синхронізація міток із друзями в реальному часі.",
+        "en": "New Waypoints system: create colored 3D world markers (M — manager, N — quick marker), live distance overlay, and real-time waypoint sharing with friends.",
+        "ru": "Новая система меток («Метки»): создание цветных 3D-точек в мире (M — меню, N — быстрая метка), отображение дистанции и синхронизация меток с друзьями в реальном времени."
       }
     }
   }
