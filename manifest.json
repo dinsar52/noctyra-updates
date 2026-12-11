@@ -1,15 +1,15 @@
 {
   "launcher": {
-    "version": "1.4.8.4-beta",
+    "version": "1.4.8.5-beta",
     "updateType": "addon",
     "baseVersion": "1.4.8-beta",
-    "addonRevision": 4,
+    "addonRevision": 5,
     "publishedAt": "2026-12-11",
-    "downloadUrl": "https://github.com/dinsar52/noctyra-updates/releases/download/v1.4.8.4-beta/Noctyra-Setup-1.4.8.4-beta.exe",
+    "downloadUrl": "https://github.com/dinsar52/noctyra-updates/releases/download/v1.4.8.5-beta/Noctyra-Setup-1.4.8.5-beta.exe",
     "changelog": {
-      "uk": "• Нова вкладка «Магазин»: вітрина підписок (Базовий / ★ PRO / ⚡ ГЛ. Адміністратор), колекційних рамок профілю та банерів із живим переглядом на власному аватарі\n• Оновлений ексклюзивний банер Noctyra OG Founder: збережено фірмову кольорову гаму, додано логотип Noctyra (як на ярлику) та світловий підпис NOCTYRA\n• Оновлені рангові рамки Бронза, Срібло та Золото в стилі PUBG Mobile: фігурні металеві кути-крила, бічні шеврони, верхній герб/корона з каменем і нижній щит рангу (I / II / III)",
-      "en": "• New Store tab: showcase for account tiers (Basic / ★ PRO / ⚡ Head Admin), collectible frames & banners with live avatar preview\n• Upgraded exclusive Noctyra OG Founder banner: preserved signature nebula colors + added Noctyra shortcut logo and glowing NOCTYRA wordmark\n• Upgraded PUBG Mobile-style Bronze, Silver & Gold frames: sculpted metallic corner armor wings, side chevrons, top crown/crest with gem & rank shield (I / II / III)",
-      "ru": "• Новая вкладка «Магазин»: витрина подписок (Базовый / ★ PRO / ⚡ ГЛ. Администратор), коллекционных рамок и баннеров с живым предпросмотром\n• Обновлённый эксклюзивный баннер Noctyra OG Founder: сохранён фирменный цвет, добавлен логотип Noctyra (как на ярлыке) и подпись NOCTYRA\n• Обновлённые ранговые рамки Бронза, Серебро и Золото в стиле PUBG Mobile: фигурные металлические крылья-углы, шевроны, верхняя корона/герб и щит ранга (I / II / III)"
+      "uk": "• Консоль приховано для звичайних гравців і перетворено на інтерактивну Head Admin Console (доступна лише для ГЛ. Адміністратора): команди help, grant <@нік> <tier> [--og], whois, status, refresh, check-updates, stop, open-dir та історія команд ↑/↓\n• З вкладки «Магазин» прибрано картку ГЛ. Адміністратора — тепер чиста вітрина «Базовий» та «★ PRO»\n• Рангові рамки «Срібло» та «Золото» тепер ексклюзивно для підписки ★ PRO (захищено на рівні UI, бекенду та БД), а «Бронза» залишилася безкоштовною",
+      "en": "• Console hidden for regular players and upgraded into an interactive Head Admin Console (grant, whois, status, refresh, check-updates, stop, open-dir + command history)\n• Removed Head Admin card from Store — clean Basic vs ★ PRO showcase\n• Silver & Gold PUBG-style rank frames now require a ★ PRO subscription (enforced across UI, backend, and DB trigger), while Bronze remains free",
+      "ru": "• Консоль скрыта для обычных игроков и превращена в интерактивную Head Admin Console (команды grant, whois, status, refresh, check-updates, stop, open-dir + история ↑/↓)\n• Из вкладки «Магазин» убрана карточка ГЛ. Администратора — осталась витрина «Базовый» и «★ PRO»\n• Ранговые рамки «Серебро» и «Золото» теперь доступны только с подпиской ★ PRO (проверка в UI, бэкенде и БД), а «Бронза» осталась бесплатной"
     }
   },
   "visuals": {
