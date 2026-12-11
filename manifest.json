@@ -1,26 +1,26 @@
 {
   "launcher": {
-    "version": "1.4.8-beta",
-    "updateType": "release",
+    "version": "1.4.8.2-beta",
+    "updateType": "addon",
     "baseVersion": "1.4.8-beta",
-    "addonRevision": 0,
+    "addonRevision": 2,
     "publishedAt": "2026-12-11",
-    "downloadUrl": "https://github.com/dinsar52/noctyra-updates/releases/download/v1.4.8-beta/Noctyra-Setup-1.4.8-beta.exe",
+    "downloadUrl": "https://github.com/dinsar52/noctyra-updates/releases/download/v1.4.8.2-beta/Noctyra-Setup-1.4.8.2-beta.exe",
     "changelog": {
-      "uk": "• Реальний пошук друзів за кодом дружби (NCT-XXXX) та Google-поштою через хмарну синхронізацію + живий онлайн-статус («У грі», «В мережі», «Відійшов», «Не в мережі») навіть між різними мережами\n• Покращено авто-оновлення та перезапуск: при натисканні «Оновити та перезавантажити» старий процес коректно завершується без блокування файлів, встановлюється нова версія та лаунчер автоматично перезапускається\n• Реальне завантаження та запуск усіх версій Minecraft (Fabric fallback, legacy virtual assets для 1.8.9–1.12.2)",
-      "en": "• Real internet-wide Friend Code (NCT-XXXX) & Google email lookup with live Online / In-Game / Away / Offline status sync\n• Improved Update & Restart: cleanly terminates lingering launcher processes before silent install and reliably relaunches the updated launcher\n• Reliable download & launch for all Minecraft versions (Fabric loader fallback, legacy virtual assets for 1.8.9–1.12.2)",
-      "ru": "• Реальный поиск друзей по коду дружбы (NCT-XXXX) и Google-почте через облачную синхронизацию + живой онлайн-статус («В игре», «В сети», «Отошёл», «Не в сети») даже между разными сетями\n• Улучшено автообновление и перезапуск: при нажатии «Обновить и перезагрузить» старый процесс корректно завершается без блокировки файлов, устанавливается новая версия и лаунчер автоматически перезапускается\n• Надёжная загрузка и запуск всех версий Minecraft (Fabric fallback, legacy virtual assets для 1.8.9–1.12.2)"
+      "uk": "• Плавна кінематографічна анімація входу в лаунчер (світлове кільце, пульсація неону, плавний перехід в інтерфейс і плавні анімації вкладок)\n• Спрощений вхід через Google в 1 клік (як через браузер у хмарі Supabase з авто-поверненням у вікно лаунчера, так і миттєвий локальний Google-вхід без обов’язкового налаштування сервера)\n• Посилений захист: scrypt-хешування паролів з випадковою сіллю, HMAC-SHA256 контроль цілісності локального сховища, Windows DPAPI шифрування та перевірка localhost-only для OAuth",
+      "en": "• Smooth cinematic launcher startup animation (glowing halo emblem, aurora pulse, fluid reveal & tab transitions)\n• Simplified 1-click Google Sign-In (browser PKCE OAuth with auto-focus return + instant protected Google sign-in out of the box)\n• Upgraded security: scrypt per-user salted password hashing, HMAC-SHA256 vault integrity check, Windows DPAPI encryption & strict localhost-only OAuth callback",
+      "ru": "• Плавная кинематографичная анимация входа в лаунчер (световое кольцо, неоновое свечение, плавный переход в интерфейс и анимации вкладок)\n• Упрощённый вход через Google в 1 клик (через браузер в Supabase с авто-возвратом окна + мгновенный защищённый вход без обязательной настройки)\n• Усиленная защита: scrypt-хеширование паролей с солью, HMAC-SHA256 проверка целостности хранилища, Windows DPAPI и строгая проверка localhost для OAuth"
     }
   },
   "visuals": {
     "26.3": {
-      "version": "1.4.8-beta",
-      "fileName": "noctyra-visuals-1.4.8-beta+26.3.jar",
-      "downloadUrl": "https://github.com/dinsar52/noctyra-updates/releases/download/v1.4.8-beta/noctyra-visuals-1.4.8-beta+26.3.jar",
+      "version": "1.4.8.1-beta",
+      "fileName": "noctyra-visuals-1.4.8.1-beta+26.3.jar",
+      "downloadUrl": "https://github.com/dinsar52/noctyra-updates/releases/download/v1.4.8.1-beta/noctyra-visuals-1.4.8.1-beta+26.3.jar",
       "changelog": {
-        "uk": "Оновлення версії до 1.4.8-beta.",
-        "en": "Version bump to 1.4.8-beta.",
-        "ru": "Обновление версии до 1.4.8-beta."
+        "uk": "Безпечне відстеження ігрової активності («На сервері» / «В одиночній грі» без передачі IP) + оновлений сучасний інтерфейс налаштувань.",
+        "en": "Privacy-safe activity tracking (On a server / Singleplayer without IP exposure) + modern settings UI.",
+        "ru": "Безопасное отслеживание игровой активности («На сервере» / «В одиночной игре» без передачи IP) + современный интерфейс настроек."
       }
     }
   }
