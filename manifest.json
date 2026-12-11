@@ -1,11 +1,11 @@
 {
   "launcher": {
-    "version": "1.4.8.7-beta",
+    "version": "1.4.8.8-beta",
     "updateType": "addon",
     "baseVersion": "1.4.8-beta",
-    "addonRevision": 7,
+    "addonRevision": 8,
     "publishedAt": "2026-12-11",
-    "downloadUrl": "https://github.com/dinsar52/noctyra-updates/releases/download/v1.4.8.7-beta/Noctyra-Setup-1.4.8.7-beta.exe",
+    "downloadUrl": "https://github.com/dinsar52/noctyra-updates/releases/download/v1.4.8.8-beta/Noctyra-Setup-1.4.8.8-beta.exe",
     "changelog": {
       "uk": "• Виправлено запуск Minecraft 1.8.9 – 1.12.2: вікно гри відкривається коректно (javaw.exe), підтримується роздільна здатність та безпечна двостороння синхронізація біндів і мови\n• Значок Noctyra біля ніка (як у Lunar Client): іконка клієнта тепер відображається одразу після ніка гравця над головою, у списку TAB та в Target HUD з живою синхронізацією онлайн-гравців через лаунчер\n• Оновлено «Мітки» (M / N): виправлено введення назв, додано перейменування міток, повну синхронізацію із зареєстрованими друзями Noctyra Launcher та швидкий обмін мітками в 1 клік",
       "en": "• Fixed launching Minecraft 1.8.9 – 1.12.2: game window opens visibly via javaw.exe with proper resolution and clean LWJGL 2/3 keybind & language sync\n• Lunar-style Noctyra Icon Badge: displays the crisp Noctyra icon right after player nicknames in-world, in TAB list, and in Target HUD with live online presence sync\n• Upgraded Waypoints (M / N): fixed text typing & waypoint naming/renaming via native inputs, automatic sync with registered Noctyra Launcher friends, and instant 1-click waypoint sharing",
@@ -14,9 +14,9 @@
   },
   "visuals": {
     "26.3": {
-      "version": "1.4.8.7-beta",
-      "fileName": "noctyra-visuals-1.4.8.7-beta+26.3.jar",
-      "downloadUrl": "https://github.com/dinsar52/noctyra-updates/releases/download/v1.4.8.7-beta/noctyra-visuals-1.4.8.7-beta+26.3.jar",
+      "version": "1.4.8.8-beta",
+      "fileName": "noctyra-visuals-1.4.8.8-beta+26.3.jar",
+      "downloadUrl": "https://github.com/dinsar52/noctyra-updates/releases/download/v1.4.8.8-beta/noctyra-visuals-1.4.8.8-beta+26.3.jar",
       "changelog": {
         "uk": "Значок Noctyra біля ніка (над головою, у TAB та Target HUD як у Lunar), синхронізація зареєстрованих друзів із лаунчером, виправлене введення назв міток та обмін мітками в 1 клік.",
         "en": "Lunar-style Noctyra icon badge next to nicknames (nametag, TAB, Target HUD), automatic registered friends sync with launcher, fixed waypoint naming/renaming and 1-click sharing.",
