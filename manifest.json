@@ -1,26 +1,26 @@
 {
   "launcher": {
-    "version": "1.4.7-beta",
+    "version": "1.4.8-beta",
     "updateType": "release",
-    "baseVersion": "1.4.7-beta",
+    "baseVersion": "1.4.8-beta",
     "addonRevision": 0,
     "publishedAt": "2026-12-11",
-    "downloadUrl": "https://github.com/dinsar52/noctyra-updates/releases/download/v1.4.7-beta/Noctyra-Setup-1.4.7-beta.exe",
+    "downloadUrl": "https://github.com/dinsar52/noctyra-updates/releases/download/v1.4.8-beta/Noctyra-Setup-1.4.8-beta.exe",
     "changelog": {
-      "uk": "• Steam-подібний Google-профіль лаунчера: прив'язка Google-акаунта безпосередньо до лаунчера з власним кодом дружби (NCT-XXXX) та статусом\n• Система друзів та їхній онлайн: додавання друзів за кодом дружби, Google-поштою чи ніком, живий статус («У грі», «В мережі», «Відійшов», «Не в мережі») та пошук гравців Noctyra поруч у LAN/VPN\n• Усі попередні покращення: оновлені частинки удару, розділений ViewModel, пропорційне масштабування ClickGUI, перемикач вогню та новий фон лаунчера",
-      "en": "• Steam-style Launcher Google Profile: bind your Google account directly to the launcher with a unique Friend Code (NCT-XXXX) and live status\n• Friends & Live Online system: add friends by Friend Code, Google email, or nickname, track live status (In-Game, Online, Away, Offline), and discover nearby Noctyra players on LAN/VPN\n• Includes upgraded hit particles, split ViewModel, proportional ClickGUI scaling, Fire Overlay toggle, and new launcher background",
-      "ru": "• Steam-подобный Google-профиль лаунчера: привязка Google-аккаунта к самому лаунчеру с уникальным кодом дружбы (NCT-XXXX) и статусом\n• Система друзей и их онлайн: добавление друзей по коду дружбы, Google-почте или нику, живой статус («В игре», «В сети», «Отошёл», «Не в сети») и поиск игроков Noctyra рядом в LAN/VPN\n• Включает обновлённые частицы удара, разделённый ViewModel, пропорциональное масштабирование ClickGUI, переключатель огня и новый фон лаунчера"
+      "uk": "• Повноцінна Google-прив’язка: підтримка Google OAuth 2.0 з аватаром та верифікацією, швидка прив’язка за поштою, керування видимістю активності\n• Повноцінний онлайн друзів через інтернет (хмарна синхронізація + LAN/VPN), вхідні запити в друзі (Прийняти/Відхилити), запрошення в гру, фільтри та пошук друзів\n• Новий інтерфейс налаштувань Noctyra Visuals: сучасний двопанельний дизайн як у нативному клієнті, зрозумілі описи кожної функції, фільтри «Усі / Увімкнені» та вбудований інспектор без тісних поповерів",
+      "en": "• Full Google Account linking: Google OAuth 2.0 with avatar & verification badge, quick email link, and activity visibility toggle\n• Full internet online friends system (cloud sync + LAN/VPN), incoming friend requests (Accept/Decline), game invites, online filters & search\n• Redesigned Noctyra Visuals settings UI: modern 2-pane native-client layout, clear descriptions for every feature, Enabled filter & inline detail inspector",
+      "ru": "• Полноценная привязка Google: поддержка Google OAuth 2.0 с аватаром и верификацией, быстрая привязка по почте, управление видимостью активности\n• Полноценный онлайн друзей через интернет (облачная синхронизация + LAN/VPN), входящие запросы в друзья (Принять/Отклонить), приглашения в игру, фильтры и поиск\n• Новый интерфейс настроек Noctyra Visuals: современный двухпанельный дизайн нативного клиента, понятные описания функций, фильтры и встроенный инспектор"
     }
   },
   "visuals": {
     "26.3": {
-      "version": "1.4.7-beta",
-      "fileName": "noctyra-visuals-1.4.7-beta+26.3.jar",
-      "downloadUrl": "https://github.com/dinsar52/noctyra-updates/releases/download/v1.4.7-beta/noctyra-visuals-1.4.7-beta+26.3.jar",
+      "version": "1.4.8-beta",
+      "fileName": "noctyra-visuals-1.4.8-beta+26.3.jar",
+      "downloadUrl": "https://github.com/dinsar52/noctyra-updates/releases/download/v1.4.8-beta/noctyra-visuals-1.4.8-beta+26.3.jar",
       "changelog": {
-        "uk": "Оновлення версії до 1.4.7-beta (синхронізація з системою профілю та друзів лаунчера).",
-        "en": "Version bump to 1.4.7-beta (synced with launcher profile and friends system).",
-        "ru": "Обновление версии до 1.4.7-beta (синхронизация с системой профиля и друзей лаунчера)."
+        "uk": "Новий сучасний двопанельний інтерфейс налаштувань Noctyra Visuals зі зрозумілими описами кожної функції, фільтрами та вбудованим інспектором.",
+        "en": "Redesigned modern 2-pane Noctyra Visuals settings UI with clear feature descriptions, filters, and inline detail inspector.",
+        "ru": "Новый современный двухпанельный интерфейс настроек Noctyra Visuals с понятными описаниями функций, фильтрами и встроенным инспектором."
       }
     }
   }
