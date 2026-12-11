@@ -1,15 +1,15 @@
 {
   "launcher": {
-    "version": "1.4.8.2-beta",
+    "version": "1.4.8.3-beta",
     "updateType": "addon",
     "baseVersion": "1.4.8-beta",
-    "addonRevision": 2,
+    "addonRevision": 3,
     "publishedAt": "2026-12-11",
-    "downloadUrl": "https://github.com/dinsar52/noctyra-updates/releases/download/v1.4.8.2-beta/Noctyra-Setup-1.4.8.2-beta.exe",
+    "downloadUrl": "https://github.com/dinsar52/noctyra-updates/releases/download/v1.4.8.3-beta/Noctyra-Setup-1.4.8.3-beta.exe",
     "changelog": {
-      "uk": "• Плавна кінематографічна анімація входу в лаунчер (світлове кільце, пульсація неону, плавний перехід в інтерфейс і плавні анімації вкладок)\n• Спрощений вхід через Google в 1 клік (як через браузер у хмарі Supabase з авто-поверненням у вікно лаунчера, так і миттєвий локальний Google-вхід без обов’язкового налаштування сервера)\n• Посилений захист: scrypt-хешування паролів з випадковою сіллю, HMAC-SHA256 контроль цілісності локального сховища, Windows DPAPI шифрування та перевірка localhost-only для OAuth",
-      "en": "• Smooth cinematic launcher startup animation (glowing halo emblem, aurora pulse, fluid reveal & tab transitions)\n• Simplified 1-click Google Sign-In (browser PKCE OAuth with auto-focus return + instant protected Google sign-in out of the box)\n• Upgraded security: scrypt per-user salted password hashing, HMAC-SHA256 vault integrity check, Windows DPAPI encryption & strict localhost-only OAuth callback",
-      "ru": "• Плавная кинематографичная анимация входа в лаунчер (световое кольцо, неоновое свечение, плавный переход в интерфейс и анимации вкладок)\n• Упрощённый вход через Google в 1 клик (через браузер в Supabase с авто-возвратом окна + мгновенный защищённый вход без обязательной настройки)\n• Усиленная защита: scrypt-хеширование паролей с солью, HMAC-SHA256 проверка целостности хранилища, Windows DPAPI и строгая проверка localhost для OAuth"
+      "uk": "• Перевірка існування пошти в Google (правила Gmail + жива перевірка DNS MX серверів Google із чіткою помилкою)\n• 3 нові металеві рамки профілю в стилі PUBG Mobile: Бронза, Срібло та Золото\n• Ексклюзивний банер «✦ NOCTYRA OG FOUNDER» лише для акаунтів, зареєстрованих до цього оновлення (для нових гравців заблоковано)\n• 3 типи акаунтів: Базовий (безкоштовний), ★ PRO (куплений) та ⚡ ГЛ. Адміністратор (розробника) з адмін-панеллю видачі підписок за @username",
+      "en": "• Google email verification (strict Gmail format rules + live Google DNS MX verification)\n• 3 new PUBG Mobile-style metallic profile frames: Bronze, Silver, and Gold\n• Exclusive «✦ NOCTYRA OG FOUNDER» banner granted only to accounts registered before this update (locked for new registrations)\n• 3 account tiers: Basic, ★ PRO, and ⚡ Head Administrator with a secure tier-granting admin panel",
+      "ru": "• Проверка существования почты в Google (правила Gmail + живая проверка DNS MX серверов Google)\n• 3 новые металлические рамки профиля в стиле PUBG Mobile: Бронза, Серебро и Золото\n• Эксклюзивный баннер «✦ NOCTYRA OG FOUNDER» только для аккаунтов, зарегистрированных до этого обновления (заблокирован для новых)\n• 3 типа аккаунтов: Базовый, ★ PRO и ⚡ ГЛ. Администратор с админ-панелью выдачи подписок по @username"
     }
   },
   "visuals": {
