@@ -1,26 +1,26 @@
 {
   "launcher": {
-    "version": "1.4.8-beta",
-    "updateType": "release",
+    "version": "1.4.8.1-beta",
+    "updateType": "addon",
     "baseVersion": "1.4.8-beta",
-    "addonRevision": 0,
+    "addonRevision": 1,
     "publishedAt": "2026-12-11",
-    "downloadUrl": "https://github.com/dinsar52/noctyra-updates/releases/download/v1.4.8-beta/Noctyra-Setup-1.4.8-beta.exe",
+    "downloadUrl": "https://github.com/dinsar52/noctyra-updates/releases/download/v1.4.8.1-beta/Noctyra-Setup-1.4.8.1-beta.exe",
     "changelog": {
-      "uk": "• Повноцінна Google-прив’язка: підтримка Google OAuth 2.0 з аватаром та верифікацією, швидка прив’язка за поштою, керування видимістю активності\n• Повноцінний онлайн друзів через інтернет (хмарна синхронізація + LAN/VPN), вхідні запити в друзі (Прийняти/Відхилити), запрошення в гру, фільтри та пошук друзів\n• Новий інтерфейс налаштувань Noctyra Visuals: сучасний двопанельний дизайн як у нативному клієнті, зрозумілі описи кожної функції, фільтри «Усі / Увімкнені» та вбудований інспектор без тісних поповерів",
-      "en": "• Full Google Account linking: Google OAuth 2.0 with avatar & verification badge, quick email link, and activity visibility toggle\n• Full internet online friends system (cloud sync + LAN/VPN), incoming friend requests (Accept/Decline), game invites, online filters & search\n• Redesigned Noctyra Visuals settings UI: modern 2-pane native-client layout, clear descriptions for every feature, Enabled filter & inline detail inspector",
-      "ru": "• Полноценная привязка Google: поддержка Google OAuth 2.0 с аватаром и верификацией, быстрая привязка по почте, управление видимостью активности\n• Полноценный онлайн друзей через интернет (облачная синхронизация + LAN/VPN), входящие запросы в друзья (Принять/Отклонить), приглашения в игру, фильтры и поиск\n• Новый интерфейс настроек Noctyra Visuals: современный двухпанельный дизайн нативного клиента, понятные описания функций, фильтры и встроенный инспектор"
+      "uk": "• Повноцінний захист акаунтів (Windows DPAPI шифрування сесій, захист від перебору пароля, серверний Row Level Security у Supabase)\n• Реєстрація та вхід в акаунт Noctyra з паролем + готовий вхід через Google у системному браузері (PKCE)\n• Пошук зареєстрованих друзів, запити в друзі та живий онлайн із безпечним відображенням активності («На сервері» / «В одиночній грі» без розкриття IP)\n• Повністю кастомізований публічний профіль гравця (власний аватар і банер, 8 тем банера, 6 рамок, акцентний колір, статус і біографія), який бачать інші гравці",
+      "en": "• Hardened account security (Windows DPAPI encrypted sessions, brute-force protection, Supabase Row Level Security)\n• Password-protected Noctyra account registration & login + browser Google OAuth (PKCE)\n• Search registered players, friend requests, and live online activity (On a server / Singleplayer without exposing server IP)\n• Full customizable public player profile (custom avatar & banner, 8 banner themes, 6 frames, accent colors, status & bio) visible to other players",
+      "ru": "• Усиленная защита аккаунтов (шифрование сессий Windows DPAPI, защита от перебора пароля, серверный Row Level Security в Supabase)\n• Регистрация и вход в аккаунт Noctyra с паролем + вход через Google в браузере (PKCE)\n• Поиск зарегистрированных друзей, запросы и живой онлайн с безопасным статусом («На сервере» / «В одиночной игре» без показа IP)\n• Полностью кастомизируемый публичный профиль игрока (свой аватар и баннер, 8 тем, 6 рамок, акцентный цвет, статус и биография), видимый другим игрокам"
     }
   },
   "visuals": {
     "26.3": {
-      "version": "1.4.8-beta",
-      "fileName": "noctyra-visuals-1.4.8-beta+26.3.jar",
-      "downloadUrl": "https://github.com/dinsar52/noctyra-updates/releases/download/v1.4.8-beta/noctyra-visuals-1.4.8-beta+26.3.jar",
+      "version": "1.4.8.1-beta",
+      "fileName": "noctyra-visuals-1.4.8.1-beta+26.3.jar",
+      "downloadUrl": "https://github.com/dinsar52/noctyra-updates/releases/download/v1.4.8.1-beta/noctyra-visuals-1.4.8.1-beta+26.3.jar",
       "changelog": {
-        "uk": "Новий сучасний двопанельний інтерфейс налаштувань Noctyra Visuals зі зрозумілими описами кожної функції, фільтрами та вбудованим інспектором.",
-        "en": "Redesigned modern 2-pane Noctyra Visuals settings UI with clear feature descriptions, filters, and inline detail inspector.",
-        "ru": "Новый современный двухпанельный интерфейс настроек Noctyra Visuals с понятными описаниями функций, фильтрами и встроенным инспектором."
+        "uk": "Безпечне відстеження ігрової активності («На сервері» / «В одиночній грі» без передачі IP) + оновлений сучасний інтерфейс налаштувань.",
+        "en": "Privacy-safe activity tracking (On a server / Singleplayer without IP exposure) + modern settings UI.",
+        "ru": "Безопасное отслеживание игровой активности («На сервере» / «В одиночной игре» без передачи IP) + современный интерфейс настроек."
       }
     }
   }
