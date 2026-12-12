@@ -1,26 +1,26 @@
 {
   "launcher": {
-    "version": "1.4.8.9-beta",
+    "version": "1.4.8.10-beta",
     "updateType": "addon",
     "baseVersion": "1.4.8-beta",
-    "addonRevision": 9,
+    "addonRevision": 10,
     "publishedAt": "2026-12-12",
-    "downloadUrl": "https://github.com/dinsar52/noctyra-updates/releases/download/v1.4.8.9-beta/Noctyra-Setup-1.4.8.9-beta.exe",
+    "downloadUrl": "https://github.com/dinsar52/noctyra-updates/releases/download/v1.4.8.10-beta/Noctyra-Setup-1.4.8.10-beta.exe",
     "changelog": {
-      "uk": "• Відкрито гру з Noctyra Visuals для всіх гравців — тепер можна грати не лише з ★ PRO, а й із Базовою підпискою\n• Активовано підписку ★ PRO для акаунта @rasher_2 (доступ до рамок «Срібло» та «Золото» і всіх PRO-функцій)\n• Додано живу синхронізацію підписок Noctyra (tiers.json): видані підписки застосовуються автоматично при запуску лаунчера",
-      "en": "• Unlocked Noctyra Visuals gameplay for all players — now playable on Basic accounts as well as ★ PRO\n• Activated ★ PRO subscription for @rasher_2 (unlocks Silver & Gold frames and all PRO features)\n• Added live Noctyra subscription registry sync (tiers.json): granted tiers now apply automatically on launcher startup",
-      "ru": "• Открыта игра с Noctyra Visuals для всех игроков — теперь можно играть не только с ★ PRO, но и с Базовой подпиской\n• Активирована подписка ★ PRO для аккаунта @rasher_2 (доступ к рамкам «Серебро» и «Золото» и всем PRO-функциям)\n• Добавлена живая синхронизация подписок Noctyra (tiers.json): выданные подписки применяются автоматически при запуске лаунчера"
+      "uk": "• Автоматична поява банера оновлень зверху лаунчера + надійний автоматичний перезапуск після «Оновити та перезавантажити»\n• Мітки (Waypoints): прибрано кнопку синхронізації, додано автосинхронізацію акаунта лаунчера з Minecraft, виправлено обмін мітками через інтернет та додано зміну клавіші міток у налаштуваннях візуалів\n• Зменшено розмір меню Noctyra Visuals для більшої зручності, а кулдаун предметів тепер показується в секундах замість відсотків\n• Прибрано напис (PUBG Tier) у магазині та додано автонормалізацію URL Supabase",
+      "en": "• Automatic top update banner detection + reliable automatic launcher relaunch after Update & Restart\n• Waypoints: removed manual Sync button, added automatic Launcher ↔ Minecraft account sync, fixed internet waypoint sharing, and added custom waypoint keybind settings inside Visuals GUI\n• Made Noctyra Visuals menu more compact and switched item cooldowns HUD from percent to exact seconds\n• Removed (PUBG Tier) label in Shop and added automatic Supabase URL normalization",
+      "ru": "• Автоматическое появление баннера обновлений сверху лаунчера + надёжный автоперезапуск после «Обновить и перезагрузить»\n• Метки (Waypoints): убрана кнопка синхронизации, добавлена автосинхронизация аккаунта лаунчера с Minecraft, исправлен обмен метками через интернет и добавлена смена клавиши меток в настройках визуалов\n• Уменьшено меню Noctyra Visuals, а кулдаун предметов теперь отображается в секундах вместо процентов\n• Убрана надпись (PUBG Tier) в магазине и добавлена автонормализация URL Supabase"
     }
   },
   "visuals": {
     "26.3": {
-      "version": "1.4.8.8-beta",
-      "fileName": "noctyra-visuals-1.4.8.8-beta+26.3.jar",
-      "downloadUrl": "https://github.com/dinsar52/noctyra-updates/releases/download/v1.4.8.8-beta/noctyra-visuals-1.4.8.8-beta+26.3.jar",
+      "version": "1.4.8.10-beta",
+      "fileName": "noctyra-visuals-1.4.8.10-beta+26.3.jar",
+      "downloadUrl": "https://github.com/dinsar52/noctyra-updates/releases/download/v1.4.8.10-beta/noctyra-visuals-1.4.8.10-beta+26.3.jar",
       "changelog": {
-        "uk": "Значок Noctyra біля ніка (над головою, у TAB та Target HUD як у Lunar), синхронізація зареєстрованих друзів із лаунчером, виправлене введення назв міток та обмін мітками в 1 клік.",
-        "en": "Lunar-style Noctyra icon badge next to nicknames (nametag, TAB, Target HUD), automatic registered friends sync with launcher, fixed waypoint naming/renaming and 1-click sharing.",
-        "ru": "Значок Noctyra возле ника (над головой, в TAB и Target HUD как у Lunar), синхронизация зарегистрированных друзей с лаунчером, исправленный ввод названий меток и обмен метками в 1 клик."
+        "uk": "Кулдаун предметів у секундах, компактніше меню Noctyra Visuals, вибір клавіші міток у налаштуваннях візуалів, виправлений обмін мітками та автосинхронізація акаунтів без кнопки синхронізації.",
+        "en": "Item cooldowns in seconds, more compact Noctyra Visuals menu, custom waypoint keybinds in Visuals settings, fixed live waypoint sharing, and automatic account sync without manual Sync button.",
+        "ru": "Кулдаун предметов в секундах, более компактное меню Noctyra Visuals, выбор клавиши меток в настройках визуалов, исправленный обмен метками и автосинхронизация аккаунтов без кнопки синхронизации."
       }
     }
   }
