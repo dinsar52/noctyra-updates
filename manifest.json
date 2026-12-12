@@ -1,26 +1,26 @@
 {
   "launcher": {
-    "version": "1.4.8.10-beta",
-    "updateType": "addon",
-    "baseVersion": "1.4.8-beta",
-    "addonRevision": 10,
+    "version": "1.4.9.0-beta",
+    "updateType": "release",
+    "baseVersion": "1.4.9-beta",
+    "addonRevision": 0,
     "publishedAt": "2026-12-12",
-    "downloadUrl": "https://github.com/dinsar52/noctyra-updates/releases/download/v1.4.8.10-beta/Noctyra-Setup-1.4.8.10-beta.exe",
+    "downloadUrl": "https://github.com/dinsar52/noctyra-updates/releases/download/v1.4.9.0-beta/Noctyra-Setup-1.4.9.0-beta.exe",
     "changelog": {
-      "uk": "• Автоматична поява банера оновлень зверху лаунчера + надійний автоматичний перезапуск після «Оновити та перезавантажити»\n• Мітки (Waypoints): прибрано кнопку синхронізації, додано автосинхронізацію акаунта лаунчера з Minecraft, виправлено обмін мітками через інтернет та додано зміну клавіші міток у налаштуваннях візуалів\n• Зменшено розмір меню Noctyra Visuals для більшої зручності, а кулдаун предметів тепер показується в секундах замість відсотків\n• Прибрано напис (PUBG Tier) у магазині та додано автонормалізацію URL Supabase",
-      "en": "• Automatic top update banner detection + reliable automatic launcher relaunch after Update & Restart\n• Waypoints: removed manual Sync button, added automatic Launcher ↔ Minecraft account sync, fixed internet waypoint sharing, and added custom waypoint keybind settings inside Visuals GUI\n• Made Noctyra Visuals menu more compact and switched item cooldowns HUD from percent to exact seconds\n• Removed (PUBG Tier) label in Shop and added automatic Supabase URL normalization",
-      "ru": "• Автоматическое появление баннера обновлений сверху лаунчера + надёжный автоперезапуск после «Обновить и перезагрузить»\n• Метки (Waypoints): убрана кнопка синхронизации, добавлена автосинхронизация аккаунта лаунчера с Minecraft, исправлен обмен метками через интернет и добавлена смена клавиши меток в настройках визуалов\n• Уменьшено меню Noctyra Visuals, а кулдаун предметов теперь отображается в секундах вместо процентов\n• Убрана надпись (PUBG Tier) в магазине и добавлена автонормализация URL Supabase"
+      "uk": "• Новий інтерфейс налаштувань Noctyra Visuals із плавним градієнтом під активну тему, логотипом лаунчера, блоком акаунта з префіксом із лаунчера (ГЛ. АДМІН / ★ PRO / БАЗОВИЙ), водяним знаком та зміною розміру вікна (кнопками −/+, перетягуванням кута й повзунком)\n• Усі налаштування частинок об’єднано на одній сторінці «Частинки» + додано кастомні 3D-частинки «arsloh» (золотисто-кремові сфери при ударі та щільні фігури — зірки, серця, стрілки, квадрати — при бігу)\n• Перероблено вхід через Google у лаунчері для стабільної роботи без збоїв DNS/VPN + вибір @username і автосинхронізація з Minecraft\n• Включає виправлення обміну мітками, кулдаун предметів у секундах, автопояву банера оновлень зверху та надійний автоперезапуск після оновлення",
+      "en": "• Redesigned Noctyra Visuals settings UI with smooth theme-aware gradients, launcher logo, account card with launcher rank prefix (HEAD ADMIN / ★ PRO / BASIC), subtle watermark, and live window resizing (−/+ controls, corner drag & scale slider)\n• Unified all particle settings onto a single Particles page + added custom 3D 'arsloh' particles (glowing golden-cream orbs on hit & dense geometric shapes — stars, hearts, arrows, squares — while running)\n• Reworked Google sign-in in launcher for rock-solid reliability (no DNS/VPN failures, custom @username support, auto Minecraft sync)\n• Includes fixed waypoint sharing, item cooldowns in seconds, automatic top update banner, and reliable post-update relaunch",
+      "ru": "• Новый интерфейс настроек Noctyra Visuals с плавным градиентом под активную тему, логотипом лаунчера, блоком аккаунта с префиксом из лаунчера (ГЛ. АДМИН / ★ PRO / БАЗОВЫЙ), водяным знаком и изменением размера окна (кнопками −/+, перетягиванием угла и ползунком)\n• Все настройки частиц объединены на одной странице «Частицы» + добавлены кастомные 3D-частицы «arsloh» (золотисто-кремовые сферы при ударе и плотные фигуры — звёзды, сердца, стрелки, квадраты — при беге)\n• Переработан вход через Google в лаунчере для стабильной работы без сбоев DNS/VPN + выбор @username и автосинхронизация с Minecraft\n• Включает исправленный обмен метками, кулдаун предметов в секундах, автопоявление баннера обновлений сверху и надёжный автоперезапуск после обновления"
     }
   },
   "visuals": {
     "26.3": {
-      "version": "1.4.8.10-beta",
-      "fileName": "noctyra-visuals-1.4.8.10-beta+26.3.jar",
-      "downloadUrl": "https://github.com/dinsar52/noctyra-updates/releases/download/v1.4.8.10-beta/noctyra-visuals-1.4.8.10-beta+26.3.jar",
+      "version": "1.4.9.0-beta",
+      "fileName": "noctyra-visuals-1.4.9.0-beta+26.3.jar",
+      "downloadUrl": "https://github.com/dinsar52/noctyra-updates/releases/download/v1.4.9.0-beta/noctyra-visuals-1.4.9.0-beta+26.3.jar",
       "changelog": {
-        "uk": "Кулдаун предметів у секундах, компактніше меню Noctyra Visuals, вибір клавіші міток у налаштуваннях візуалів, виправлений обмін мітками та автосинхронізація акаунтів без кнопки синхронізації.",
-        "en": "Item cooldowns in seconds, more compact Noctyra Visuals menu, custom waypoint keybinds in Visuals settings, fixed live waypoint sharing, and automatic account sync without manual Sync button.",
-        "ru": "Кулдаун предметов в секундах, более компактное меню Noctyra Visuals, выбор клавиши меток в настройках визуалов, исправленный обмен метками и автосинхронизация аккаунтов без кнопки синхронизации."
+        "uk": "Новий градієнтний інтерфейс Noctyra Visuals із зміною розміру вікна, логотипом та префіксом акаунта, єдина сторінка «Частинки» та кастомні 3D-частинки «arsloh» (сфери на удар + зірки/серця/стрілки при бігу).",
+        "en": "Redesigned gradient Noctyra Visuals UI with live window resize, logo & rank prefix, unified Particles page, and custom 3D 'arsloh' particles (golden orbs on hit + stars/hearts/arrows while running).",
+        "ru": "Новый градиентный интерфейс Noctyra Visuals с изменением размера окна, логотипом и префиксом аккаунта, единая страница «Частицы» и кастомные 3D-частицы «arsloh» (сферы при ударе + звёзды/сердца/стрелки при беге)."
       }
     }
   }
