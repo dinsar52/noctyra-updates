@@ -7,9 +7,9 @@
     "publishedAt": "2026-12-12",
     "downloadUrl": "https://github.com/dinsar52/noctyra-updates/releases/download/v1.4.8.9-beta/Noctyra-Setup-1.4.8.9-beta.exe",
     "changelog": {
-      "uk": "• Активовано підписку ★ PRO для акаунта @rasher_2 (доступ до рамок «Срібло» та «Золото» і всіх PRO-функцій)\n• Додано живу синхронізацію підписок Noctyra (tiers.json): тепер видані підписки застосовуються автоматично при запуску лаунчера",
-      "en": "• Activated ★ PRO subscription for @rasher_2 (unlocks Silver & Gold frames and all PRO features)\n• Added live Noctyra subscription registry sync (tiers.json): granted tiers now apply automatically on launcher startup",
-      "ru": "• Активирована подписка ★ PRO для аккаунта @rasher_2 (доступ к рамкам «Серебро» и «Золото» и всем PRO-функциям)\n• Добавлена живая синхронизация подписок Noctyra (tiers.json): выданные подписки теперь применяются автоматически при запуске лаунчера"
+      "uk": "• Відкрито гру з Noctyra Visuals для всіх гравців — тепер можна грати не лише з ★ PRO, а й із Базовою підпискою\n• Активовано підписку ★ PRO для акаунта @rasher_2 (доступ до рамок «Срібло» та «Золото» і всіх PRO-функцій)\n• Додано живу синхронізацію підписок Noctyra (tiers.json): видані підписки застосовуються автоматично при запуску лаунчера",
+      "en": "• Unlocked Noctyra Visuals gameplay for all players — now playable on Basic accounts as well as ★ PRO\n• Activated ★ PRO subscription for @rasher_2 (unlocks Silver & Gold frames and all PRO features)\n• Added live Noctyra subscription registry sync (tiers.json): granted tiers now apply automatically on launcher startup",
+      "ru": "• Открыта игра с Noctyra Visuals для всех игроков — теперь можно играть не только с ★ PRO, но и с Базовой подпиской\n• Активирована подписка ★ PRO для аккаунта @rasher_2 (доступ к рамкам «Серебро» и «Золото» и всем PRO-функциям)\n• Добавлена живая синхронизация подписок Noctyra (tiers.json): выданные подписки применяются автоматически при запуске лаунчера"
     }
   },
   "visuals": {
