@@ -1,15 +1,15 @@
 {
   "launcher": {
-    "version": "1.4.9.0-beta",
-    "updateType": "release",
+    "version": "1.4.9.1-beta",
+    "updateType": "addon",
     "baseVersion": "1.4.9-beta",
-    "addonRevision": 0,
-    "publishedAt": "2026-12-12",
-    "downloadUrl": "https://github.com/dinsar52/noctyra-updates/releases/download/v1.4.9.0-beta/Noctyra-Setup-1.4.9.0-beta.exe",
+    "addonRevision": 1,
+    "publishedAt": "2026-12-13",
+    "downloadUrl": "https://github.com/dinsar52/noctyra-updates/releases/download/v1.4.9.1-beta/Noctyra-Setup-1.4.9.1-beta.exe",
     "changelog": {
-      "uk": "• Нова хмара Noctyra Cloud (Cloudflare Workers + D1, регіон EEUR): миттєва проста реєстрація та вхід без лімітів підтвердження пошти, друзі, живий онлайн, запрошення в гру й адмін-видача підписок працюють одразу у всіх гравців\n• Новий інтерфейс налаштувань Noctyra Visuals із плавним градієнтом, логотипом лаунчера, блоком акаунта з префіксом (ГЛ. АДМІН / ★ PRO / БАЗОВИЙ), водяним знаком та зміною розміру вікна\n• Єдина сторінка «Частинки» + кастомні 3D-частинки «arsloh» (сфери при ударі та щільні зірки, серця, стрілки й квадрати при бігу)\n• Перероблено вхід через Google, виправлено обмін мітками, кулдаун предметів у секундах, автопояву банера оновлень зверху та автоперезапуск після оновлення",
-      "en": "• New Noctyra Cloud (Cloudflare Workers + D1, EEUR): instant frictionless registration & login with zero email limits, friends, live online presence, invites, and admin tier grants out of the box for all players\n• Redesigned Noctyra Visuals settings UI with smooth gradients, launcher logo, account card with rank prefix, watermark, and live window resize\n• Unified Particles page + custom 3D 'arsloh' particles (golden orbs on hit & dense stars, hearts, arrows, squares while running)\n• Reworked Google sign-in, fixed waypoint sharing, item cooldowns in seconds, automatic top update banner, and reliable post-update relaunch",
-      "ru": "• Новое облако Noctyra Cloud (Cloudflare Workers + D1, регион EEUR): мгновенная простая регистрация и вход без лимитов подтверждения почты, друзья, живой онлайн, приглашения в игру и админ-выдача подписок сразу у всех игроков\n• Новый интерфейс настроек Noctyra Visuals с плавным градиентом, логотипом лаунчера, блоком аккаунта с префиксом (ГЛ. АДМИН / ★ PRO / БАЗОВЫЙ), водяным знаком и изменением размера окна\n• Единая страница «Частицы» + кастомные 3D-частицы «arsloh» (сферы при ударе и плотные звёзды, сердца, стрелки и квадраты при беге)\n• Переработан вход через Google, исправлен обмен метками, кулдаун предметов в секундах, автопоявление баннера обновлений сверху и автоперезапуск после обновления"
+      "uk": "• Реальна перевірка пошти при реєстрації та вході через Google: перевірка MX-записів домену, блокування одноразових пошт та обов’язковий 6-значний код підтвердження на пошту\n• Оновлена панель ГЛ. Адміністратора в лаунчері: живий список усіх зареєстрованих гравців із поштою та онлайном, видача/зняття підписок (Basic / PRO / ГЛ. Адмін + OG Founder) у 1 клік, видалення акаунтів та нові консольні команди users / deluser\n• Базу Noctyra Cloud (Cloudflare D1) повністю очищено від старих тестових акаунтів",
+      "en": "• Real email verification for registration and Google sign-in: live DNS MX validation, disposable email blocking, and mandatory 6-digit email verification code\n• Upgraded Head Admin panel inside the launcher: live directory of all registered players with email & online status, 1-click tier management (Basic / PRO / Head Admin + OG Founder), account deletion, and new console commands (users / deluser)\n• Noctyra Cloud (Cloudflare D1) database cleaned of all legacy test accounts",
+      "ru": "• Реальная проверка почты при регистрации и входе через Google: проверка MX-записей домена, блокировка одноразовых почт и обязательный 6-значный код подтверждения на почту\n• Обновлённая панель ГЛ. Администратора в лаунчере: живой список всех зарегистрированных игроков с почтой и онлайном, выдача/снятие подписок (Basic / PRO / ГЛ. Админ + OG Founder) в 1 клик, удаление аккаунтов и новые консольные команды users / deluser\n• База Noctyra Cloud (Cloudflare D1) полностью очищена от старых тестовых аккаунтов"
     }
   },
   "visuals": {
