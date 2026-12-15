@@ -1,26 +1,26 @@
 {
   "launcher": {
-    "version": "1.4.9.1-beta",
+    "version": "1.4.9.2-beta",
     "updateType": "addon",
     "baseVersion": "1.4.9-beta",
-    "addonRevision": 1,
-    "publishedAt": "2026-12-13",
-    "downloadUrl": "https://github.com/dinsar52/noctyra-updates/releases/download/v1.4.9.1-beta/Noctyra-Setup-1.4.9.1-beta.exe",
+    "addonRevision": 2,
+    "publishedAt": "2026-12-15",
+    "downloadUrl": "https://github.com/dinsar52/noctyra-updates/releases/download/v1.4.9.2-beta/Noctyra-Setup-1.4.9.2-beta.exe",
     "changelog": {
-      "uk": "• Реальна перевірка пошти при реєстрації та вході через Google: перевірка MX-записів домену, блокування одноразових пошт та обов’язковий 6-значний код підтвердження на пошту\n• Оновлена панель ГЛ. Адміністратора в лаунчері: живий список усіх зареєстрованих гравців із поштою та онлайном, видача/зняття підписок (Basic / PRO / ГЛ. Адмін + OG Founder) у 1 клік, видалення акаунтів та нові консольні команди users / deluser\n• Базу Noctyra Cloud (Cloudflare D1) повністю очищено від старих тестових акаунтів",
-      "en": "• Real email verification for registration and Google sign-in: live DNS MX validation, disposable email blocking, and mandatory 6-digit email verification code\n• Upgraded Head Admin panel inside the launcher: live directory of all registered players with email & online status, 1-click tier management (Basic / PRO / Head Admin + OG Founder), account deletion, and new console commands (users / deluser)\n• Noctyra Cloud (Cloudflare D1) database cleaned of all legacy test accounts",
-      "ru": "• Реальная проверка почты при регистрации и входе через Google: проверка MX-записей домена, блокировка одноразовых почт и обязательный 6-значный код подтверждения на почту\n• Обновлённая панель ГЛ. Администратора в лаунчере: живой список всех зарегистрированных игроков с почтой и онлайном, выдача/снятие подписок (Basic / PRO / ГЛ. Админ + OG Founder) в 1 клик, удаление аккаунтов и новые консольные команды users / deluser\n• База Noctyra Cloud (Cloudflare D1) полностью очищена от старых тестовых аккаунтов"
+      "uk": "• Реальний вхід через Google OAuth 2.0 у браузері (офіційна сторінка вибору Google-акаунта, автоматичне підтягування пошти, імені та аватара, захист nonce + одноразовий обмін токена)\n• Новий кастомний чорний фон головного меню Minecraft (26.3) із фіолетовими логотипами Noctyra по центру, у верхньому лівому та нижньому правому кутах і фіолетовим заголовком «Noctyra»",
+      "en": "• Real Google OAuth 2.0 browser sign-in (official Google account chooser, automatic email/name/avatar sync, nonce CSRF protection & one-time token exchange)\n• New custom black Minecraft (26.3) main menu background with purple Noctyra logos in the center, top-left & bottom-right corners, and glowing purple 'Noctyra' wordmark",
+      "ru": "• Реальный вход через Google OAuth 2.0 в браузере (официальная страница выбора Google-аккаунта, автоматическая синхронизация почты, имени и аватара, защита nonce и одноразовый обмен токена)\n• Новый кастомный чёрный фон главного меню Minecraft (26.3) с фиолетовыми логотипами Noctyra по центру, в левом верхнем и правом нижнем углах и фиолетовым заголовком «Noctyra»"
     }
   },
   "visuals": {
     "26.3": {
-      "version": "1.4.9.0-beta",
-      "fileName": "noctyra-visuals-1.4.9.0-beta+26.3.jar",
-      "downloadUrl": "https://github.com/dinsar52/noctyra-updates/releases/download/v1.4.9.0-beta/noctyra-visuals-1.4.9.0-beta+26.3.jar",
+      "version": "1.4.9.2-beta",
+      "fileName": "noctyra-visuals-1.4.9.2-beta+26.3.jar",
+      "downloadUrl": "https://github.com/dinsar52/noctyra-updates/releases/download/v1.4.9.2-beta/noctyra-visuals-1.4.9.2-beta+26.3.jar",
       "changelog": {
-        "uk": "Новий градієнтний інтерфейс Noctyra Visuals із зміною розміру вікна, логотипом та префіксом акаунта, єдина сторінка «Частинки» та кастомні 3D-частинки «arsloh» (сфери на удар + зірки/серця/стрілки при бігу).",
-        "en": "Redesigned gradient Noctyra Visuals UI with live window resize, logo & rank prefix, unified Particles page, and custom 3D 'arsloh' particles (golden orbs on hit + stars/hearts/arrows while running).",
-        "ru": "Новый градиентный интерфейс Noctyra Visuals с изменением размера окна, логотипом и префиксом аккаунта, единая страница «Частицы» и кастомные 3D-частицы «arsloh» (сферы при ударе + звёзды/сердца/стрелки при беге)."
+        "uk": "Новий чорний фон головного меню Minecraft із фіолетовими логотипами Noctyra (великий по центру + кутові логотипи) та заголовком «Noctyra», а також перемикач у розділі «Оформлення».",
+        "en": "New black Minecraft main menu background with purple Noctyra logos (large center + top-left & bottom-right corners) and 'Noctyra' wordmark, toggleable in Appearance settings.",
+        "ru": "Новый чёрный фон главного меню Minecraft с фиолетовыми логотипами Noctyra (большой по центру + угловые логотипы) и заголовком «Noctyra», с переключателем в разделе «Оформление»."
       }
     }
   }
