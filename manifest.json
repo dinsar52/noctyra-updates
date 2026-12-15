@@ -1,26 +1,26 @@
 {
   "launcher": {
-    "version": "1.5.0-beta",
-    "updateType": "release",
+    "version": "1.5.0.1-beta",
+    "updateType": "addon",
     "baseVersion": "1.5.0-beta",
-    "addonRevision": 0,
-    "publishedAt": "2026-12-15",
-    "downloadUrl": "https://github.com/dinsar52/noctyra-updates/releases/download/v1.5.0-beta/Noctyra-Setup-1.5.0-beta.exe",
+    "addonRevision": 1,
+    "publishedAt": "2026-12-16",
+    "downloadUrl": "https://github.com/dinsar52/noctyra-updates/releases/download/v1.5.0.1-beta/Noctyra-Setup-1.5.0.1-beta.exe",
     "changelog": {
-      "uk": "• Реальний вхід через Google OAuth 2.0 у браузері (офіційна сторінка вибору Google-акаунта, автоматичне підтягування пошти, імені та аватара, захист nonce + одноразовий обмін токена)\n• Новий кастомний чорний фон головного меню Minecraft (26.3) із фіолетовими логотипами Noctyra по центру, у верхньому лівому та нижньому правому кутах і фіолетовим заголовком «Noctyra»",
-      "en": "• Real Google OAuth 2.0 browser sign-in (official Google account chooser, automatic email/name/avatar sync, nonce CSRF protection & one-time token exchange)\n• New custom black Minecraft (26.3) main menu background with purple Noctyra logos in the center, top-left & bottom-right corners, and glowing purple 'Noctyra' wordmark",
-      "ru": "• Реальный вход через Google OAuth 2.0 в браузере (официальная страница выбора Google-аккаунта, автоматическая синхронизация почты, имени и аватара, защита nonce и одноразовый обмен токена)\n• Новый кастомный чёрный фон главного меню Minecraft (26.3) с фиолетовыми логотипами Noctyra по центру, в левом верхнем и правом нижнем углах и фиолетовым заголовком «Noctyra»"
+      "uk": "• Покращена HD-якість фону головного меню Minecraft Noctyra (26.3): нові чіткі кристалічні логотипи 1024×1024, перемальований чіткий заголовок «Noctyra», лінійна фільтрація (.mcmeta) та динамічний підбір міпмапів без пікселів і розмиття\n• Оновлений високоякісний фон лаунчера Noctyra (2560×1440 QHD) без розмиття та артефактів стиснення",
+      "en": "• Upgraded HD Noctyra Minecraft (26.3) main menu background: ultra-sharp 1024×1024 crystalline emblems, crisp supersampled 'Noctyra' wordmark, linear texture filtering (.mcmeta) and dynamic physical-pixel mipmap selection with zero pixelation or blur\n• Remastered 2560×1440 QHD Noctyra launcher background with sharper detail and no compression artifacts",
+      "ru": "• Улучшено HD-качество фона главного меню Minecraft Noctyra (26.3): новые чёткие кристаллические логотипы 1024×1024, перерисованный чёткий заголовок «Noctyra», линейная фильтрация (.mcmeta) и динамический подбор мипмапов без пикселей и размытия\n• Обновлён высококачественный фон лаунчера Noctyra (2560×1440 QHD) без размытия и артефактов сжатия"
     }
   },
   "visuals": {
     "26.3": {
-      "version": "1.5.0-beta",
-      "fileName": "noctyra-visuals-1.5.0-beta+26.3.jar",
-      "downloadUrl": "https://github.com/dinsar52/noctyra-updates/releases/download/v1.5.0-beta/noctyra-visuals-1.5.0-beta%2B26.3.jar",
+      "version": "1.5.0.1-beta",
+      "fileName": "noctyra-visuals-1.5.0.1-beta+26.3.jar",
+      "downloadUrl": "https://github.com/dinsar52/noctyra-updates/releases/download/v1.5.0.1-beta/noctyra-visuals-1.5.0.1-beta%2B26.3.jar",
       "changelog": {
-        "uk": "Новий чорний фон головного меню Minecraft із фіолетовими логотипами Noctyra (великий по центру + кутові логотипи) та заголовком «Noctyra», а також перемикач у розділі «Оформлення».",
-        "en": "New black Minecraft main menu background with purple Noctyra logos (large center + top-left & bottom-right corners) and 'Noctyra' wordmark, toggleable in Appearance settings.",
-        "ru": "Новый чёрный фон главного меню Minecraft с фиолетовыми логотипами Noctyra (большой по центру + угловые логотипы) и заголовком «Noctyra», с переключателем в разделе «Оформление»."
+        "uk": "HD-оновлення фону головного меню Minecraft Noctyra: чіткі 1024×1024 кристалічні логотипи, чіткий заголовок «Noctyra», лінійна фільтрація та автопідбір міпмапів без пікселів і розмиття.",
+        "en": "HD upgrade for the Noctyra Minecraft main menu background: crisp 1024×1024 crystalline emblems, razor-sharp 'Noctyra' wordmark, linear filtering and dynamic mipmap selection without pixelation or blur.",
+        "ru": "HD-обновление фона главного меню Minecraft Noctyra: чёткие 1024×1024 кристаллические логотипы, чёткий заголовок «Noctyra», линейная фильтрация и автоподбор мипмапов без пикселей и размытия."
       }
     }
   }
